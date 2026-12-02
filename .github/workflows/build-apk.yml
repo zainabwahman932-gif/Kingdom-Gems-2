@@ -12,6 +12,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Extract app folder
+        run: unzip -o KingdomGems-app-folder.zip -d .
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
